@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACTO</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container-header">
+            <h1 class="titulo-libreria">Contacto</h1>
+            <nav class="navegacion">
+                <ul class="menu">
+                    <li><a href="Index.html">Inicio</a></li>
+                    <li><a href="CATALOGO.html">Catálogo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content-contacto">
+        <div class="contacto-container">
+            <!-- Sección Izquierda: Mapa -->
+            <section class="seccion-izquierda">
+                <div class="mapa-container">
+                    <h2>Ubicación</h2>
+                    <img src="IMAGENES/mapa.jpg" alt="Ciudad Bolívar" class="mapa-imagen">
+                    <p class="ubicacion-texto">Ciudad Bolívar, Bogotá D.C.</p>
+                </div>
+            </section>
+
+            <!-- Sección Derecha: Información y Formulario -->
+            <section class="seccion-derecha">
+                <!-- Información de Contacto -->
+                <div class="info-contacto">
+                    <h2>Información de Contacto</h2>
+                    <ul class="lista-info">
+                        <li>
+                            <strong>Dirección:</strong> 
+                            <span>Carrera 30 #12-45, Bogotá D.C.</span>
+                        </li>
+                        <li>
+                            <strong>Barrio:</strong> 
+                            <span>Ciudad Bolívar</span>
+                        </li>
+                        <li>
+                            <strong>Teléfono:</strong> 
+                            <span>(+57) 320 264 33 18</span>
+                        </li>
+                        <li>
+                            <strong>Horario de Atención:</strong> 
+                            <span>Lunes a Viernes: 9:00 AM - 6:00 PM<br>Sábado: 10:00 AM - 4:00 PM<br>Domingo: Cerrado</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Formulario de Contacto -->
+                <div class="formulario-contacto">
+                    <h2>Déjanos tus datos</h2>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="nombre">Nombre Completo:</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="correo">Correo:</label>
+                            <input type="email" id="correo" name="correo" placeholder="Tu correo electrónico" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefono">Número de Contacto:</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="Tu número de teléfono" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="descripcion">Descripción:</label>
+                            <textarea id="descripcion" name="descripcion" rows="6" placeholder="Cuéntanos tu consulta o comentario" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-enviar">Enviar Solicitud</button>
+                    </form>
+
+                    <p class="mensaje-confirmacion">Atenderemos tu solicitud lo antes posible.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Librería JP. Todos los derechos reservados.</p>
+            <p>Contacto: info@libreriajp.com | Teléfono: +57 320 864 32 18</p>
+        </div>
+    </footer>
+</body>
+</html>

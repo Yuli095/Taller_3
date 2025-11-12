@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CATALOGO</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="Script.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container-header">
+            <h1 class="titulo-libreria">Catálogo</h1>
+            <nav class="navegacion">
+                <ul class="menu">
+                    <li><a href="Index.html">Inicio</a></li>
+                    <li><a href="CONTACTO.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+        <!-- CUERPO - MOSAICO DE LIBROS -->
+    <main class="main-content">
+        <section class="mosaico-libros">
+            <!-- LIBRO 1 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/Quijote.jpg" alt="Libro 1">
+                </div>
+                <h3 class="libro-titulo">El Quijote</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(1)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 2 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/CIEN_AÑOS.jpg" alt="Libro 2">
+                </div>
+                <h3 class="libro-titulo">Cien Años de Soledad</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(2)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 3 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/Grey.jpg" alt="Libro 3">
+                </div>
+                <h3 class="libro-titulo">Dorian Grey</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(3)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 4 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/Orgullo.jpg" alt="Libro 4">
+                </div>
+                <h3 class="libro-titulo">Orgullo y Prejuicio</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(4)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 5 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/Gatsby.jpg" alt="Libro 5">
+                </div>
+                <h3 class="libro-titulo">El Gran Gatsby</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(5)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 6 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/moby.jpg" alt="Libro 6">
+                </div>
+                <h3 class="libro-titulo">Moby Dick</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(6)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 7 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/Crimen.jpg" alt="Libro 7">
+                </div>
+                <h3 class="libro-titulo">Crimen y Castigo</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(7)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 8 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/Frankenstein.jpg" alt="Libro 8">
+                </div>
+                <h3 class="libro-titulo">Frankenstein</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(8)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 9 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/Principito.jpg" alt="Libro 9">
+                </div>
+                <h3 class="libro-titulo">El Principito</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(9)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 10 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/Codigo.jpg" alt="Libro 10">
+                </div>
+                <h3 class="libro-titulo">El Código Da Vinci</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(10)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 11 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/Potter.jpg" alt="Libro 11">
+                </div>
+                <h3 class="libro-titulo">Harry Potter</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(11)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 12 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/Sr_Anillos.jpg" alt="Libro 12">
+                </div>
+                <h3 class="libro-titulo">El Señor de los Anillos</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(12)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 13 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/Ruiseñor.jpg" alt="Libro 13">
+                </div>
+                <h3 class="libro-titulo">Matar a un Ruiseñor</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(13)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 14 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/comedia.jpg" alt="Libro 14">
+                </div>
+                <h3 class="libro-titulo">Divina comedia</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(14)">Ver Más</button>
+            </div>
+
+            <!-- LIBRO 15 -->
+            <div class="libro-card">
+                <div class="libro-imagen">
+                    <img src="IMAGENES/Hobbit.jpg" alt="Libro 15">
+                </div>
+                <h3 class="libro-titulo">El Hobbit</h3>
+                <button class="btn-ver-mas" onclick="abrirModal(15)">Ver Más</button>
+            </div>
+        </section>
+    </main>
+
+
+
+    <!-- MODALES DE INFORMACIÓN DEL LIBRO -->
+    <div id="modal1" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(1)">&times;</span>
+            <h2>El Quijote</h2>
+            <p><strong>Autor:</strong> Miguel de Cervantes</p>
+            <p><strong>Año:</strong> 1605</p>
+            <p><strong>Descripción:</strong> La historia del ingenioso caballero Don Quijote de la Mancha, una de las obras maestras de la literatura universal.</p>
+            <p><strong>Precio:</strong> $15.99</p>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(2)">&times;</span>
+            <h2>Cien Años de Soledad</h2>
+            <p><strong>Autor:</strong> Gabriel García Márquez</p>
+            <p><strong>Año:</strong> 1967</p>
+            <p><strong>Descripción:</strong> Una novela épica que narra la historia de la familia Buendía en el pueblo ficticio de Macondo.</p>
+            <p><strong>Precio:</strong> $18.50</p>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(3)">&times;</span>
+            <h2>1984</h2>
+            <p><strong>Autor:</strong> George Orwell</p>
+            <p><strong>Año:</strong> 1949</p>
+            <p><strong>Descripción:</strong> Una novela distópica que presenta un futuro totalitario y opresivo.</p>
+            <p><strong>Precio:</strong> $14.99</p>
+        </div>
+    </div>
+
+    <div id="modal4" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(4)">&times;</span>
+            <h2>Orgullo y Prejuicio</h2>
+            <p><strong>Autor:</strong> Jane Austen</p>
+            <p><strong>Año:</strong> 1813</p>
+            <p><strong>Descripción:</strong> Una novela romántica sobre Elizabeth Bennet y Mr. Darcy en la Inglaterra del siglo XIX.</p>
+            <p><strong>Precio:</strong> $12.99</p>
+        </div>
+    </div>
+
+    <div id="modal5" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(5)">&times;</span>
+            <h2>El Gatsby Maravilloso</h2>
+            <p><strong>Autor:</strong> F. Scott Fitzgerald</p>
+            <p><strong>Año:</strong> 1925</p>
+            <p><strong>Descripción:</strong> La historia del misterioso Jay Gatsby y su obsesión por recuperar el amor perdido.</p>
+            <p><strong>Precio:</strong> $13.99</p>
+        </div>
+    </div>
+
+    <div id="modal6" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(6)">&times;</span>
+            <h2>Mujercitas</h2>
+            <p><strong>Autor:</strong> Louisa May Alcott</p>
+            <p><strong>Año:</strong> 1868</p>
+            <p><strong>Descripción:</strong> La historia de las cuatro hermanas March durante la Guerra Civil Americana.</p>
+            <p><strong>Precio:</strong> $11.99</p>
+        </div>
+    </div>
+
+    <div id="modal7" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(7)">&times;</span>
+            <h2>Crimen y Castigo</h2>
+            <p><strong>Autor:</strong> Fiódor Dostoyevski</p>
+            <p><strong>Año:</strong> 1866</p>
+            <p><strong>Descripción:</strong> Una novela psicológica sobre un estudiante que comete un crimen y sus consecuencias morales.</p>
+            <p><strong>Precio:</strong> $17.99</p>
+        </div>
+    </div>
+
+    <div id="modal8" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(8)">&times;</span>
+            <h2>Jane Eyre</h2>
+            <p><strong>Autor:</strong> Charlotte Brontë</p>
+            <p><strong>Año:</strong> 1847</p>
+            <p><strong>Descripción:</strong> La historia de una joven huérfana que lucha por su independencia y su amor.</p>
+            <p><strong>Precio:</strong> $13.50</p>
+        </div>
+    </div>
+
+    <div id="modal9" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(9)">&times;</span>
+            <h2>Wuthering Heights</h2>
+            <p><strong>Autor:</strong> Emily Brontë</p>
+            <p><strong>Año:</strong> 1847</p>
+            <p><strong>Descripción:</strong> Una novela gótica sobre el amor y la venganza en los páramos de Yorkshire.</p>
+            <p><strong>Precio:</strong> $14.50</p>
+        </div>
+    </div>
+
+    <div id="modal10" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(10)">&times;</span>
+            <h2>El Código Da Vinci</h2>
+            <p><strong>Autor:</strong> Dan Brown</p>
+            <p><strong>Año:</strong> 2003</p>
+            <p><strong>Descripción:</strong> Un thriller de misterio que combina el arte, la historia y la religión.</p>
+            <p><strong>Precio:</strong> $16.99</p>
+        </div>
+    </div>
+
+    <div id="modal11" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(11)">&times;</span>
+            <h2>Harry Potter</h2>
+            <p><strong>Autor:</strong> J.K. Rowling</p>
+            <p><strong>Año:</strong> 1997</p>
+            <p><strong>Descripción:</strong> La primera novela de la famosa serie sobre un joven mago y su aventura en Hogwarts.</p>
+            <p><strong>Precio:</strong> $15.50</p>
+        </div>
+    </div>
+
+    <div id="modal12" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(12)">&times;</span>
+            <h2>El Señor de los Anillos</h2>
+            <p><strong>Autor:</strong> J.R.R. Tolkien</p>
+            <p><strong>Año:</strong> 1954</p>
+            <p><strong>Descripción:</strong> Una epopeya de fantasía sobre la lucha contra el mal en la Tierra Media.</p>
+            <p><strong>Precio:</strong> $19.99</p>
+        </div>
+    </div>
+
+    <div id="modal13" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(13)">&times;</span>
+            <h2>Dune</h2>
+            <p><strong>Autor:</strong> Frank Herbert</p>
+            <p><strong>Año:</strong> 1965</p>
+            <p><strong>Descripción:</strong> Una novela de ciencia ficción épica ambientada en el planeta desértico de Arrakis.</p>
+            <p><strong>Precio:</strong> $18.99</p>
+        </div>
+    </div>
+
+    <div id="modal14" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(14)">&times;</span>
+            <h2>La Revolución de los Gusanos</h2>
+            <p><strong>Autor:</strong> Frank Herbert</p>
+            <p><strong>Año:</strong> 1979</p>
+            <p><strong>Descripción:</strong> Una continuación épica de la serie Dune con nuevas intrigas políticas y desafíos.</p>
+            <p><strong>Precio:</strong> $17.50</p>
+        </div>
+    </div>
+
+    <div id="modal15" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar" onclick="cerrarModal(15)">&times;</span>
+            <h2>El Hobbit</h2>
+            <p><strong>Autor:</strong> J.R.R. Tolkien</p>
+            <p><strong>Año:</strong> 1937</p>
+            <p><strong>Descripción:</strong> La historia de Bilbo Bolsón y su aventura en la Tierra Media.</p>
+            <p><strong>Precio:</strong> $14.99</p>
+        </div>
+    </div>
+
+      
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Librería JP. Todos los derechos reservados.</p>
+            <p>Contacto: info@libreriajp.com | Teléfono: +57 320 864 32 18</p>
+        </div>
+    </footer>
+
+    
+</body>
+
+
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Librería JP</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="Script.js"></script>
+</head>
+
+<body>
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="container-header">
+            <h1 class="titulo-libreria">Librería JP</h1>
+            <nav class="navegacion">
+                <ul class="menu">
+                    <li><a href="CATALOGO.html">Catálogo</a></li>
+                    <li><a href="CONTACTO.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN DE INTRODUCCIÓN -->
+    <section class="seccion-intro">
+        <div class="intro-contenedor">
+            <h2>Bienvenidos a Librería JP</h2>
+            <p>Tu destino para encontrar los mejores libros y material de lectura.</p>  
+        </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL CON DOS COLUMNAS -->
+    <main class="main-content">
+        <div class="contenedor-principal">
+            
+            <!-- COLUMNA IZQUIERDA - CATEGORÍAS -->
+            <aside class="columna-izquierda">
+                <h3 class="titulo-categorias">Categorías Literarias</h3>
+                <div class="lista-categorias">
+                    <label class="categoria-item">
+                        <input type="checkbox" name="genero" value="ficcion"> Ficción
+                    </label>
+                    <label class="categoria-item">
+                        <input type="checkbox" name="genero" value="poesia-epica"> Poesía Épica
+                    </label>
+                    <label class="categoria-item">
+                        <input type="checkbox" name="genero" value="aventura"> Aventura
+                    </label>
+                    <label class="categoria-item">
+                        <input type="checkbox" name="genero" value="clasico"> Clásico
+                    </label>
+                    <label class="categoria-item">
+                        <input type="checkbox" name="genero" value="clasico-moderno"> Clásico Moderno
+                    </label>
+                    <label class="categoria-item">
+                        <input type="checkbox" name="genero" value="drama-social"> Drama Social
+                    </label>
+                    <label class="categoria-item">
+                        <input type="checkbox" name="genero" value="realismo-magico"> Realismo Mágico
+                    </label>
+                    <label class="categoria-item">
+                        <input type="checkbox" name="genero" value="fantasia"> Fantasía
+                    </label>
+                </div>
+            </aside>
+
+            <!-- COLUMNA DERECHA - IMAGEN Y CARRUSEL -->
+            <section class="columna-derecha">
+                <!-- IMAGEN CENTRADA -->
+                <div class="imagen-principal">
+                    <img src="IMAGENES/libreria.jpg" alt="Imagen principal de la librería">
+                </div>
+
+                <!-- CARRUSEL DE LIBROS -->
+                <div class="carrusel-libros">
+                    <h3 class="titulo-carrusel">Libros Destacados</h3>
+                    <div class="carrusel-contenedor">
+                        <button class="btn-carrusel btn-anterior" onclick="moverCarrusel(-1)">&lt;</button>
+                        <div class="libros-wrapper">
+                            <div class="libros-track" id="librosTrack">
+                                <div class="libro-item">
+                                    <img src="IMAGENES/libro1.jpg" alt="Libro 1">
+                                    <p class="titulo-libro">Libro 1</p>
+                                </div>
+                                <div class="libro-item">
+                                    <img src="IMAGENES/libro2.jpg" alt="Libro 2">
+                                    <p class="titulo-libro">Libro 2</p>
+                                </div>
+                                <div class="libro-item">
+                                    <img src="IMAGENES/libro3.jpg" alt="Libro 3">
+                                    <p class="titulo-libro">Libro 3</p>
+                                </div>
+                                <div class="libro-item">
+                                    <img src="IMAGENES/libro4.jpg" alt="Libro 4">
+                                    <p class="titulo-libro">Libro 4</p>
+                                </div>
+                                <div class="libro-item">
+                                    <img src="IMAGENES/libro5.jpg" alt="Libro 5">
+                                    <p class="titulo-libro">Libro 5</p>
+                                </div>
+                                <div class="libro-item">
+                                    <img src="IMAGENES/libro6.jpg" alt="Libro 6">
+                                    <p class="titulo-libro">Libro 6</p>
+                                </div>
+                                
+                            </div>
+                        </div>
+                        <button class="btn-carrusel btn-siguiente" onclick="moverCarrusel(1)">&gt;</button>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Librería JP. Todos los derechos reservados.</p>
+            <p>Contacto: info@libreriajp.com | Teléfono: +57 320 864 32 18</p>
+        </div>
+    </footer>
+
+
+</body>
+
+
+</html>
